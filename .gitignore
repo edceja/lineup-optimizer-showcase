@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Demo output
+sample/output/
+
+# Secrets and local config (never commit)
+.env
+.env.*
+*.pem
+*.key
+secrets*
+credentials*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log
